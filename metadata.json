@@ -1,0 +1,6 @@
+{
+  "name": "Cricket Live",
+  "description": "Live cricket scoreboard, ball-by-ball scorer, and full squad manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
